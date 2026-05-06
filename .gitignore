@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 结果文件
+output/
+figures/
+logs/
+
+# 原始数据文件
+data_ds15/
+data_org/
+task_A_recovery/
+data/
+memory/
