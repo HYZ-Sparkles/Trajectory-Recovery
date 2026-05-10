@@ -1,14 +1,12 @@
 [project]
 name = "code-mine"
 version = "0.1.0"
-description = "Add your description here"
+description = "西安出租车轨迹修复项目"
 readme = "README.md"
 requires-python = "==3.11.*"
 dependencies = [
     "fmm>=0.12",
     "geopandas>=1.1.3",
-    "haversine>=2.9.0",
-    "jupyterlab>=4.1.6",
     "matplotlib>=3.10.9",
     "networkx>=3.6.1",
     "numpy>=1.26.4",
@@ -16,24 +14,4 @@ dependencies = [
     "pandas>=2.3.3",
     "scipy>=1.17.1",
     "shapely>=2.1.2",
-    "tensorboard>=2.20.0",
-    "torch==2.6.0",
-    "torch-cluster @ https://data.pyg.org/whl/torch-2.6.0%2Bcu126/torch_cluster-1.6.3%2Bpt26cu126-cp311-cp311-win_amd64.whl",
-    "torch-geometric==2.7.0",
-    "torch-scatter @ https://data.pyg.org/whl/torch-2.6.0%2Bcu126/torch_scatter-2.1.2%2Bpt26cu126-cp311-cp311-win_amd64.whl",
 ]
-
-[tool.uv.extra-build-dependencies]
-torch-cluster = ["torch"]
-torch-scatter = ["torch"]
-
-[[tool.uv.index]]
-name = "pytorch-cu126"
-url = "https://download.pytorch.org/whl/cu126"
-explicit = true
-
-[tool.uv.sources]
-torch = [
-  { index = "pytorch-cu126", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
-]
-
